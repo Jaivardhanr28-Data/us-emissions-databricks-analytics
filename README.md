@@ -48,17 +48,17 @@ A single "target the biggest emitters" strategy would miss half the picture. The
 ### Page 1: National Overview
 *How big is the problem, and where?* KPI cards, county map (colour = per-person, size = total) and top 10 states.
 
-![National Overview](images/01_national_overview.png)
+![National Overview](01_national_overview.png)
 
 ### Page 2: State Drill-down
 *Within a state, which counties matter?* A single state filter drives KPI cards, the top 10 counties chart and a county detail table (one filter linked across 3 datasets).
 
-![State Drill-down](images/02_state_drilldown.png)
+![State Drill-down](02_state_drilldown.png)
 
 ### Page 3: Per-Capita Intensity
 *Who is inefficient, not just big?* Per-person emissions by county size, state ranking, a county-level scatter plot and the top 10 most intensive counties.
 
-![Per-Capita Intensity](images/03_per_capita_intensity.png)
+![Per-Capita Intensity](03_per_capita_intensity.png)
 
 ---
 
@@ -156,7 +156,7 @@ us_emissions
 ├── pipeline.sql                           ← all SQL, in run order
 ├── US_Emissions_Analytics_dashboard.pdf   ← full dashboard export
 ├── Emissions_Data_2023.csv                ← source data
-└── images/                                ← dashboard screenshots
+└── 01–03_*.png                            ← dashboard screenshots
 ```
 
 ## ▶️ How to Reproduce
